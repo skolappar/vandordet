@@ -1,5 +1,34 @@
 # Vänd på ordet
 
+Vänd på ordet is a learning app for children on [Skolappar](https://www.skolappar.org).
+
+## Play it
+
+**https://vandordet.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
+In the catalogue: https://www.skolappar.org/app/vandordet
+
+> Kotten visar mus i bild och säger ordet. Barnet drar en bricka med ett nytt första ljud till ordet och hör ett helt nytt ord bli till — hus, grus, ljus — eller ett som inte är något ord alls. Fyra ord i varje familj, tre familjer.
+
+## About Skolappar
+
+[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
+children, made by parents who build apps for their own children with their AI agents. The apps are open
+source: free to play, free to share and free to build on.
+
+## Build your own
+
+Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
+build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
+
+Publish the app wherever you like:
+
+- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
+  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
+  pictures in Skolappar's style and AI of its own.
+- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
+
+## About this app
+
 Kotten visar ett ord i bild och säger det. Under bilden står ordet med första ljudet i en
 egen ruta, och i bricklådan ligger brickor med första ljud. Barnet drar en bricka till ordet
 och hör ett helt nytt ord bli till: **hatt → katt → ratt → natt**.
@@ -43,3 +72,7 @@ __vo.skip()             // hoppa vidare till nästa familj
 ```
 
 Testat i 834×1194 och 1194×834, riktiga PointerEvents, noll JS-fel i `window.__errs`.
+
+## License
+
+MIT – free to use, share and change. See [LICENSE](LICENSE).
