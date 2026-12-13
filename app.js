@@ -475,7 +475,8 @@ function drawKotten(x, feet, size, wave) {
 function drawKottenSpel() {
   if (L.portrait) {
     // liten Kotten uppe till höger, bredvid rubriken
-    drawKotten(W - L.kW * 0.62, H * 0.028 + L.kW * 0.82, L.kW * 0.82, true);
+    const ks = Math.max(76, L.kW * 0.82);
+    drawKotten(W - ks * 0.62, H * 0.028 + ks, ks, true);
   } else {
     drawKotten(W * 0.11, H * 0.90, L.kW, true);
   }
@@ -644,8 +645,8 @@ function drawIntro() {
   G.hits.push(drawVidare(W / 2, by, r, 'play', COL.mint));
   text('Tryck för att börja', W / 2, by + r + clamp(H * 0.028, 12, 22), clamp(Math.min(W, H) * 0.026, 11, 17), COL.dim, 'center');
 
-  if (L.portrait) drawKotten(W * 0.16, H * 0.985, L.kW * 1.1, true);
-  else drawKotten(W * 0.13, H * 0.90, L.kW * 1.15, true);
+  if (L.portrait) drawKotten(W * 0.17, H * 0.93, clamp(W * 0.30, 110, 140), true);
+  else drawKotten(W * 0.13, H * 0.90, clamp(L.kW * 1.15, 110, 140), true);
 }
 
 function drawSpel() {
@@ -698,7 +699,8 @@ function drawFest() {
   const r = clamp(Math.min(W, H) * (L.portrait ? 0.068 : 0.080), 28, 54);
   const by = H - r - 26;
   G.hits.push(drawVidare(W * (L.portrait ? 0.5 : 0.86), by, r, 'igen', COL.coral));
-  if (!L.portrait) drawKotten(W * 0.06, H * 0.985, L.kW * 0.9, true);
+  if (L.portrait) drawKotten(W * 0.20, H * 0.955, clamp(W * 0.30, 110, 130), true);
+  else drawKotten(W * 0.07, H * 0.96, clamp(L.kW * 0.9, 110, 140), true);
 }
 
 /* ---------------- spel ---------------- */
